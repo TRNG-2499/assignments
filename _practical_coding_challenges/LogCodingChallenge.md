@@ -5,6 +5,8 @@ Coding Challenge Log
 2. Valid Palindrome - Easy - 2026-11-18 - Java - NeetCode
 
 # WK4
-3. 
-4. 
+3. Majority Element - Easy - 2026-11-28 - Java - NeetCode
+4. Top K Frequent Elements - Medium - 2026-11-28 - Java - NeetCode
+
+# WK5
 
