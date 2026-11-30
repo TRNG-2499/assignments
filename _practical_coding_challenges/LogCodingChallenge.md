@@ -9,4 +9,4 @@ Coding Challenge Log
 4. Top K Frequent Elements - Medium - 2026-11-28 - Java - NeetCode
 
 # WK5
-
+5. Valid Anagram - Easy - 2026-11-29 - Java - NeetCode
