@@ -3,4 +3,6 @@ Coding Challenge Log
 1. Java If-Else - Easy - 2026-11-09 - Java - HackerRank
 2. Java Regex - Medium - 2026-11-09 - Java - HackerRank
 3. Tag Content Extractor - Medium - 2026-11-20 - Java - HackerRank
-4. Java Anagrams - Easy - 2026-11-20 - Java HackerRank
+4. Java Anagrams - Easy - 2026-11-20 - Java - HackerRank
+5. Java Stack - Medium - 2026-12-1 - Java - HackerRank
+6. Java Generics - Easy - 2026-12-1 - Java - HackerRank
