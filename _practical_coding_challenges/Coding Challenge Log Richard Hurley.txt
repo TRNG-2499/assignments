@@ -12,4 +12,5 @@ Coding Challenge Log
 10. Department Highest Salary - Medium, November 20 2026, SQL, Leetcode
 11. Delete Duplicate Emails - Easy, November 23 2026, SQL, Leetcode
 12. Customers Who Never Order - Easy, November 24 2026, SQL, Leetcode
-
+13. Rising Temperature - Easy, November 25 2026, SQL, Leetcode
+14. Median of Two Sorted Arrays - Hard, December 1 2026, Java, Leetcode 
