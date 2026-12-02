@@ -39,3 +39,15 @@ Difficulty of challenge: medium
 Date completed: 11/24/2026
 Programming Language used: java
 Coding challenge platform: HackerRank
+
+Name of challenge: Java Output Formatting
+Difficulty of challenge: easy
+Date completed: 12/1/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
+
+Name of challenge: Java Loops 1
+Difficulty of challenge: easy
+Date completed: 12/1/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
