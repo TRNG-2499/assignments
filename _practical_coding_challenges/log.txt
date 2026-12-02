@@ -8,3 +8,4 @@ Diagonal Difference                 Easy        2026-11-19      Java 15         
 Plus Minus                          Easy        2026-11-19      Java 15                 HackerRank                  Pseudocode and Implementation   12/12
 Birthday Cake Candles               Easy        2026-11-24      Java 15                 HackerRank                  Pseudocode and Implementation   8/8
 Time Conversion                     Easy        2026-11-24      Java 15                 HackerRank                  Pseudocode and Implementation   10/10
+Grading Students                    Easy        2026-12-02      Java 15                 HackerRank                  Pseudocode and Implementation   12/12
