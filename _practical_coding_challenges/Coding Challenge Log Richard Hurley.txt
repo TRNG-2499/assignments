@@ -15,3 +15,4 @@ Coding Challenge Log
 13. Rising Temperature - Easy, November 25 2026, SQL, Leetcode
 14. Median of Two Sorted Arrays - Hard, December 1 2026, Java, Leetcode
 15. Add Two Numbers - Medium, December 2 2026, Java, Leetcode 
+16. Counter - Easy, December 3 2026, JavaScript, Leetcode
