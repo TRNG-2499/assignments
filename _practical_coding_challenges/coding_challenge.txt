@@ -10,3 +10,5 @@
 10. Remove Nth Node From End of List - medium -2026-11-20- java- leetcode
 11. Combine Two Tables - easy - 2026-11-23 - sql - leetcode
 12. Second Highest Salary-  medium - 2026-11-23 - sql - leetcode
+13. Generate Parentheses-  medium - 2026-12-01 - java - leetcode
+14. Merge k Sorted Lists-  hard - 2026-12-01 - java - leetcode
