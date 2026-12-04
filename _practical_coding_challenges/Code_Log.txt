@@ -7,3 +7,5 @@ Coding Challenge Log
 5. Flipping an Image - Easy - 2026-11-20 - Java - LeetCode
 6. 3Sum - Medium - 2026-11-26 - Java - Leetcode
 7. Binary Search - Easy - 2026-11-27 - Java - Leetcode
+8. Top K Frequent Elements - Medium - 2026-12-02 - Java - LeetCode
+9. Kth Largest Element In a Stream - Easy - 2026-12-03 - Java - NeetCode
