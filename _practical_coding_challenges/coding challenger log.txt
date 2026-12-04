@@ -11,3 +11,4 @@ Coding Challenge Log
 9. The Report - Medium - 11/23 - SQL - HackerRank
 10. Average Population of Each Continent - Easy - 11/23 - SQL - HackerRank
 11. Count Number Pairs - Easy - 11/24 - Java - HackerRank
+12. Validate Properly Nested Brackets - Easy - 12/04 - Java - HackerRank
