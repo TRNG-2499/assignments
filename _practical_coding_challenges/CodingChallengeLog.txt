@@ -6,3 +6,5 @@ Coding Challenge Log
 4. Java Anagrams - Easy - 2026-11-20 - Java - HackerRank
 5. Java Stack - Medium - 2026-12-1 - Java - HackerRank
 6. Java Generics - Easy - 2026-12-1 - Java - HackerRank
+7. Java Comparator - Medium - 2026-12-4 - Java - HackerRank
+8. Prime Checker - Medium - 2026-12-4 - Java - HackerRank
