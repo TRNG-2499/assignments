@@ -15,4 +15,5 @@ Japanese Cities' Names,Easy,11-23-26,SQL,HackerRank
 Weather Observation Station 1,Easy,11-23-26,SQL,HackerRank
 Weather Observation Station 3,Easy,11-23-26,SQL,HackerRank
 Weather Observation Station 4,Easy,11-23-26,SQL,HackerRank
-
+The Hurdle Race,Easy,12-4-26,Java,HackerRank
+Breaking the Records,Easy,12-4-26,Java,HackerRank
