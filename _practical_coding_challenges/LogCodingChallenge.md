@@ -10,3 +10,4 @@ Coding Challenge Log
 
 # WK5
 5. Valid Anagram - Easy - 2026-11-29 - Java - NeetCode
+6. Group Anagrams - Medium - 2026-12-06 - Java - NeetCode
