@@ -14,4 +14,7 @@ Coding Challenge Log
 
 # WK6
 7. Two sum - Easy - 2026-12-06 - Java - NeetCode
-8. 
+8. Valid Parentheses - Easy - 2026-12-06 - Java - NeetCode
+
+# WK7
+9.
