@@ -17,3 +17,4 @@ Coding Challenge Log
 15. Add Two Numbers - Medium, December 2 2026, Java, Leetcode 
 16. Counter - Easy, December 3 2026, JavaScript, Leetcode
 17. Checking if Object Instance of Class - Medium, December 4 2026, JavaScript, Leetcode
+18. Array Protoype Last - Easy, December 7 2026, JavaScript, Leetcode
