@@ -47,18 +47,20 @@ revenue_by_salesperson.salesperson_name;
 
 -- SG2
 SELECT product_units_sold_by_region.region_name,
-product_units_sold_by_region.product_name,
-MAX(units_sold) AS total_units_sold
+product_units_sold_by_region.product_name
 FROM (
     -- Get sales of each item per region
-    SELECT Product.product_name AS top_product,
+    SELECT Product.product_name,
     SUM(Sale.quantity) AS units_sold,
-    Region.region_name
+    Region.region_name,
+    ROW_NUMBER() OVER (
+        PARTITION BY Region.region_name
+        ORDER BY SUM(Sale.quantity) DESC
+    ) as rn
     FROM Product
     JOIN Sale ON Product.product_id=Sale.product_id
     JOIN Salesperson ON Sale.salesperson_id=Salesperson.salesperson_id
     JOIN Region ON Salesperson.region_id=Region.region_id
     GROUP BY Region.region_name, Product.product_name
 ) AS product_units_sold_by_region
-GROUP BY product_units_sold_by_region.region_name
-ORDER BY total_units_sold DESC;
+WHERE rn = 1;
