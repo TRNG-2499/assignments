@@ -23,13 +23,16 @@ Letter Combinations of a Phone Number,medium,2026-11-12,Java,LeetCode
 Remove Nth Node From End of List,medium,2026-11-12,Java,LeetCode
 Roman To Integer,easy,2026-11-13,Java,LeetCode
 Valid Parentheses,easy,2026-11-16,Java,LeetCode
-SQL Project Planning,medium,2026-11-19,Java,HackerRank
-Top Competitors,medium,2026-11-19,Java,HackerRank
-The Report,medium,2026-11-19,Java,HackerRank
-Ollivander's Inventory,medium,2026-11-19,Java,HackerRank
-Type of Triangle,easy,2026-11-19,Java,HackerRank
-Challenges,medium,2026-11-19,Java,HackerRank
-Contest Leaderboard,medium,2026-11-19,Java,HackerRank
-Placements,medium,2026-11-19,Java,HackerRank
-Symmetric Pairs,medium,2026-11-23,Java,HackerRank
-Interviews,hard,2026-11-23,Java,HackerRank
+SQL Project Planning,medium,2026-11-19,SQL,HackerRank
+Top Competitors,medium,2026-11-19,SQL,HackerRank
+The Report,medium,2026-11-19,SQL,HackerRank
+Ollivander's Inventory,medium,2026-11-19,SQL,HackerRank
+Type of Triangle,easy,2026-11-19,SQL,HackerRank
+Challenges,medium,2026-11-19,SQL,HackerRank
+Contest Leaderboard,medium,2026-11-19,SQL,HackerRank
+Placements,medium,2026-11-19,SQL,HackerRank
+Symmetric Pairs,medium,2026-11-23,SQL,HackerRank
+Interviews,hard,2026-11-23,SQL,HackerRank
+Item List Manager,medium,2026-12-07,React,HackerRank
+Code Review Feedback,medium,2026-12-07,React,HackerRank
+Contact Form,medium,2026-12-07,React,HackerRank
