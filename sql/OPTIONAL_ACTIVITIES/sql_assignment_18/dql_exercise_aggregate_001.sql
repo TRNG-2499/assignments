@@ -24,3 +24,15 @@ SELECT Product.product_name,
 (Product.unit_price - Product.unit_cost) AS margin
 FROM Product
 ORDER BY margin DESC LIMIT 1;
+
+-- SG1
+SELECT revenue_by_salesperson.region_name, MAX(revenue) FROM (
+    SELECT Region.region_name, Salesperson.salesperson_name,
+    SUM(Product.unit_price*Sale.quantity) AS revenue
+    FROM Region
+    JOIN Salesperson ON Region.region_id=Salesperson.region_id
+    JOIN Sale ON Salesperson.salesperson_id=Sale.salesperson_id
+    JOIN Product ON Sale.product_id=Product.product_id
+    GROUP BY Region.region_name, Salesperson.salesperson_name
+) AS revenue_by_salesperson
+GROUP BY revenue_by_salesperson.region_name;
