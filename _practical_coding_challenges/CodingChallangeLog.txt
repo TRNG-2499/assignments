@@ -51,3 +51,15 @@ Difficulty of challenge: easy
 Date completed: 12/1/2026
 Programming Language used: java
 Coding challenge platform: HackerRank
+
+Name of challenge: Java Loops 2
+Difficulty of challenge: easy
+Date completed: 12/7/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
+
+Name of challenge: Java Datatypes
+Difficulty of challenge: easy
+Date completed: 12/7/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
