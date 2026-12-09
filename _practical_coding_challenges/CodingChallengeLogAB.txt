@@ -1,3 +1,24 @@
 ex: challenge_name,difficulty,date_completed,language,platform
+//week of 11-9 to 11-13
 Java Output Formatting, Easy, 2026-11-12, Java, HackerRank
 Java Int to String, Easy, 2026-11-12, Java, HackerRank
+Java End-of-file, Easy, 2026-11-13, Java, HackerRank
+
+//week of 11-16 to 11-20
+Java Currency Formatter, Easy, 2026-11-17, Java, HackerRank
+Java Substring Comparisons, Easy, 2026-11-17, Java, HackerRank
+Java String Reverse, Easy, 2026-11-18, Java, HackerRank
+Java Hashset, Easy, 2026-11-19, Java, HackerRank
+Revising the Select Query I, Easy, 2026-11-19, SQL, HackerRank
+
+//week of 11-23 to 12-25
+Java 2D Array, Easy, 2026-11-23, Java, HackerRank
+Tag Content Extrator, Medium , 2026-11-23, Java, HackerRank
+Revising the Select Query II, Easy, 2026-11-25, SQL, HackerRank
+
+//week of 11-30 to 12-4
+Java 1D Array, Medium, 2026-12-2, Java, HackerRank
+Generics, Easy, 2026-12-2, Java, HackerRank
+Average Population, Easy, 2026-12-4, SQL(Basic), HackerRank
+Population Density Difference, Easy, 2026-12-4, SQL(Basic), HackerRank
+Weather Observation Station 12, Easy, 2026-13-4, SQL(Basic), HackerRank
