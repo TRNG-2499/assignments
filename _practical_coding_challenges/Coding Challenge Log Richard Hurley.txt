@@ -19,3 +19,4 @@ Coding Challenge Log
 17. Checking if Object Instance of Class - Medium, December 4 2026, JavaScript, Leetcode
 18. Array Protoype Last - Easy, December 7 2026, JavaScript, Leetcode
 19. Memoize II - Hard, December 8 2026, JavaScript, Leetcode 
+20. Generate Parentheses - Medium, December 9 2026, Java, Leetcode
