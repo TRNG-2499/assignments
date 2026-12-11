@@ -20,3 +20,5 @@ Coding Challenge Log
 18. Array Protoype Last - Easy, December 7 2026, JavaScript, Leetcode
 19. Memoize II - Hard, December 8 2026, JavaScript, Leetcode 
 20. Generate Parentheses - Medium, December 9 2026, Java, Leetcode
+21. Longest Substring Without Repeating Characters - Medium, December 10 2026, Java, Leetcode
+22. Regular Expression Matching - Hard, December 11 2026, Jaca, Leetcode
