@@ -47,3 +47,18 @@ Coding Challenge Log
   - Ideally, you will complete 5 per week - one per workday.
 - Upload your log to this directory under your branch on this repository
 - Logs will be checked each Friday.
+
+The log was not maintained as well as I had intended, I had been performing the tasks but forgetting to update them. 
+I have added reminders to maintain this log to my Calendar, and will include a full list of completed Hackerrank chalenges to date below
+Hackerrank - Welcome to Java - Easy
+Hackerrank - Java Stdin and Stdout I - Easy
+Java - If-Else - Easy
+Java - Stdin and Stdout II - Easy
+Java - Java Output Formatting - Easy
+Java - Java Loops I - Easy
+Java - Java Loops II - Easy
+Java - Java Datatypes - Easy
+Java - Java End-of-file - Easy
+Java - Java Static Initializer Block - Easy
+Java - Java Int to String - Easy
+Java - Java Date and Time - Easy
