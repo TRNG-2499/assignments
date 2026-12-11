@@ -17,4 +17,6 @@ Coding Challenge Log
 8. Valid Parentheses - Easy - 2026-12-06 - Java - NeetCode
 
 # WK7
-9.
+9. Customers With Positive Revenue - Easy - 2026-12-11 - SQL - Neetcode
+10. Customers Without Orders - Easy - 2026-12-11 - SQL - Neetcode
+
