@@ -12,3 +12,8 @@
 12. Second Highest Salary-  medium - 2026-11-23 - sql - leetcode
 13. Generate Parentheses-  medium - 2026-12-01 - java - leetcode
 14. Merge k Sorted Lists-  hard - 2026-12-01 - java - leetcode
+15. Java If-Else easy - 2026-12-01 - java - hackerank
+16. Java Stdin and Stdout II- easy - 2026-12-01 - java - hackerank
+17. Java Output Formatting - easy - 2026-12-01 - java - hackerank
+18. Java Loops I - easy - 2026-12-01 - java - hackerank
+19. Java Loops II - easy - 2026-12-01 - java - hackerank
