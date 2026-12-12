@@ -17,3 +17,7 @@ Weather Observation Station 3,Easy,11-23-26,SQL,HackerRank
 Weather Observation Station 4,Easy,11-23-26,SQL,HackerRank
 The Hurdle Race,Easy,12-4-26,Java,HackerRank
 Breaking the Records,Easy,12-4-26,Java,HackerRank
+Employee Names,Easy,12-11-26,SQL,HackerRank
+Employee Salaries,Easy,12-11-26,SQL,HackerRank
+Revising Aggregations - The Count Function,Easy,12-11-26,SQL,HackerRank
+Migratory Birds,Easy,12-11-26,Java,HackerRank
