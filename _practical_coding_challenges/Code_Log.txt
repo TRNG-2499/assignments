@@ -9,3 +9,5 @@ Coding Challenge Log
 7. Binary Search - Easy - 2026-11-27 - Java - Leetcode
 8. Top K Frequent Elements - Medium - 2026-12-02 - Java - LeetCode
 9. Kth Largest Element In a Stream - Easy - 2026-12-03 - Java - NeetCode
+10. 3Sum - Medium - 2026-12-09 - Java - NeetCode
+11. Container With Most Water - Medium - 2026-12-10 - Java - NeetCode
