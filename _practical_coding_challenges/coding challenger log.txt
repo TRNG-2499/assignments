@@ -12,3 +12,6 @@ Coding Challenge Log
 10. Average Population of Each Continent - Easy - 11/23 - SQL - HackerRank
 11. Count Number Pairs - Easy - 11/24 - Java - HackerRank
 12. Validate Properly Nested Brackets - Easy - 12/04 - Java - HackerRank
+13. Employees Earning More Than Their Managers - Easy - 12/07 - SQL - LeetCode
+14. Duplicate Emails - Easy - 12/07 - SQL - LeetCode
+15. Custom Fibonacci Sequence - Easy - 12/11 - Java - HackerRank
