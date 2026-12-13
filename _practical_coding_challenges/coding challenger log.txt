@@ -15,3 +15,4 @@ Coding Challenge Log
 13. Employees Earning More Than Their Managers - Easy - 12/07 - SQL - LeetCode
 14. Duplicate Emails - Easy - 12/07 - SQL - LeetCode
 15. Custom Fibonacci Sequence - Easy - 12/11 - Java - HackerRank
+16. Merge Sorted Array - Easy - 12/13 - Java - LeetCode
