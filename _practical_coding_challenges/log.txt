@@ -12,3 +12,4 @@ Grading Students                    Easy        2026-12-02      Java 15         
 Apples and Oranges                  Easy        2026-12-04      Java 15                 HackerRank                  Pseudocode and Implementation   12/12
 Breaking the Records                Easy        2026-12-07      Java 15                 HackerRank                  Pseudocode and Implementation   15/15
 Subarray Division                   Easy        2026-12-11      Java 15                 HackerRank                  Pseudocode and Implementation   3/3
+Utopian Tree                        Easy        2026-12-15      Java 15                 HackerRank                  Pseudocode and Implementation   2/2
