@@ -1,6 +1,8 @@
 package java_algorithm_assignment_01;
 
 import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
 
 public class JAA01 {
     // Sum of 1 to n minus all nums in array
@@ -18,11 +20,14 @@ public class JAA01 {
 
     public static void main(String[] args){
         int[] arr = {13, 3, 7, 11, 4, 6, 2, 10, 9, 5, 8, 1};
+        int[] arrB = {1,2,4,6};
         Arrays.sort(arr);
         int out = findMissing(arr);
         int sG1 = stretchGoalOne(arr, 4);
+        int[] sG2 = stretchGoalTwo(arrB);
         System.out.println(out);
         System.out.println(sG1);
+        System.out.println(Arrays.toString(sG2));
     }
 
     public static int stretchGoalOne(int[] inArr, int start){
@@ -46,5 +51,29 @@ public class JAA01 {
 
         // Then feed into findMissing.
         return findMissing(truncated);
+    }
+
+    public static int[] stretchGoalTwo(int[] inArr){
+        // Start second run at the previous found value. Refeed into SG1
+        int[] sg2 = new int[2];
+
+        sg2[0] = findMissing(inArr);
+        sg2[1] = stretchGoalOne(insertMissing(inArr, sg2[0]), sg2[0]);
+
+        return sg2;
+    }
+
+    public static int[] insertMissing(int[] inArr, int missingVal){
+        // Convert to ArrayList
+        List<Integer> inArray = Arrays.stream(inArr).boxed().collect(Collectors.toList());
+
+        for(int i = 0; i < inArray.size(); i++){
+            if (inArray.get(i) == missingVal - 1){
+                inArray.add(i+1, missingVal);
+                break;
+            }
+        }
+
+        return inArray.stream().mapToInt(Integer::intValue).toArray();
     }
 }
