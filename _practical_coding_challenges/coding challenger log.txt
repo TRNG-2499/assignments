@@ -16,3 +16,4 @@ Coding Challenge Log
 14. Duplicate Emails - Easy - 12/07 - SQL - LeetCode
 15. Custom Fibonacci Sequence - Easy - 12/11 - Java - HackerRank
 16. Merge Sorted Array - Easy - 12/13 - Java - LeetCode
+17. One-Pass removal of k-th Node from End - Easy 12/17 - Java - HackerRank
