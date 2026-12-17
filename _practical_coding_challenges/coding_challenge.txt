@@ -19,5 +19,5 @@
 19. Java Loops II - easy - 2026-12-11 - java - hackerank
 20. Java Regex 2 - Duplicate Words - medium - 2026-12-16 - java - hackerank
 21 Java Output Formatting - easy - 2026-12-16 - java - hackerank
-22. Java Loops I - easy - 2026-12-16 - java - hackerank
-23. Item List Manager - medium - 2026 - 12- 16 - react - hackerank
+22. Item List Manager - medium - 2026 - 12- 16 - react - hackerank
+23 Java Stdin and Stdout II - easy - 2026 - 12- 16 - java - hackerank
