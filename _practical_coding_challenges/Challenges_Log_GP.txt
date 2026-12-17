@@ -3,3 +3,4 @@
 3) Arrays DS - Easy - 11/20/2026 - Java - HackerRank
 4) 2D Array DS - Easy - 11/20/2026 - Java - HackerRank
 5) Dynamic Array - Easy - 11/20/2026 - Java - HackerRank
+6) Revising the select query 1 - Easy - 12/17/2026 - HackerRank
