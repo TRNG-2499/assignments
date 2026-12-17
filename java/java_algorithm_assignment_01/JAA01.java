@@ -2,6 +2,8 @@ package java_algorithm_assignment_01;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
+import java.util.HashMap;
 import java.util.stream.Collectors;
 
 public class JAA01 {
@@ -21,13 +23,17 @@ public class JAA01 {
     public static void main(String[] args){
         int[] arr = {13, 3, 7, 11, 4, 6, 2, 10, 9, 5, 8, 1};
         int[] arrB = {1,2,4,6};
+        int[] arrC = {1,2,2,4};
         Arrays.sort(arr);
         int out = findMissing(arr);
         int sG1 = stretchGoalOne(arr, 4);
         int[] sG2 = stretchGoalTwo(arrB);
+        int[] sG3 = stretchGoalThree(arrC);
         System.out.println(out);
         System.out.println(sG1);
         System.out.println(Arrays.toString(sG2));
+        System.out.println(Arrays.toString(sG3));
+        
     }
 
     public static int stretchGoalOne(int[] inArr, int start){
@@ -75,5 +81,31 @@ public class JAA01 {
         }
 
         return inArray.stream().mapToInt(Integer::intValue).toArray();
+    }
+
+    public static int[] stretchGoalThree(int[] inArr){
+        int[] out = new int[2];
+        // Run detectDuplicates
+        out[0] = detectDuplicate(inArr);
+        // Run findMissing
+        out[1] = findMissing(inArr);
+
+        return out;
+    }
+
+    public static int detectDuplicate(int[] inArr){
+        HashMap<Integer,Integer> tally = new HashMap<>();
+        int duplicate = 0;
+
+        for(int i : inArr){
+            if(!tally.containsKey(i)){
+                tally.put(i, 1);
+            } else {
+                tally.put(i, tally.get(i)+1);
+                duplicate = i;
+            }
+        }
+        
+        return duplicate;
     }
 }
