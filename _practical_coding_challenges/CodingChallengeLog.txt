@@ -8,3 +8,7 @@ Coding Challenge Log
 6. Java Generics - Easy - 2026-12-1 - Java - HackerRank
 7. Java Comparator - Medium - 2026-12-4 - Java - HackerRank
 8. Prime Checker - Medium - 2026-12-4 - Java - HackerRank
+9. Code Review Feedback - Medium - 2026-12-18 - React - HackerRank
+10. Contact Form - Medium - 2026-12-18 - React - HackerRank
+11. Blog Post - Medium - 2026-12-18 - React - HackerRank
+12. Employee Validation - Medium - 2026-12-18 - React - HackerRank
