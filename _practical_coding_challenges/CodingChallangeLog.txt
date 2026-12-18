@@ -63,3 +63,15 @@ Difficulty of challenge: easy
 Date completed: 12/7/2026
 Programming Language used: java
 Coding challenge platform: HackerRank
+
+Name of challenge: Java End-of-file
+Difficulty of challenge: easy
+Date completed: 12/18/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
+
+Name of challenge: Java Static Initializer Block
+Difficulty of challenge: easy
+Date completed: 12/18/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
