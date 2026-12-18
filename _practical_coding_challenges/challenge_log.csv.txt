@@ -21,3 +21,6 @@ Employee Names,Easy,12-11-26,SQL,HackerRank
 Employee Salaries,Easy,12-11-26,SQL,HackerRank
 Revising Aggregations - The Count Function,Easy,12-11-26,SQL,HackerRank
 Migratory Birds,Easy,12-11-26,Java,HackerRank
+Population Census,Easy,12-18,26,SQL,HackerRank
+African Cities,Easy,12-18-26,SQL,HackerRank
+Average Population of Each Continent,Easy,12-18-26,SQL,HackerRank
