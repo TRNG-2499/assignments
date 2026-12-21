@@ -24,3 +24,4 @@ Migratory Birds,Easy,12-11-26,Java,HackerRank
 Population Census,Easy,12-18,26,SQL,HackerRank
 African Cities,Easy,12-18-26,SQL,HackerRank
 Average Population of Each Continent,Easy,12-18-26,SQL,HackerRank
+Top Competitors,Medium,12-21-26,SQL,HackerRank
