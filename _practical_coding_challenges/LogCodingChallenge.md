@@ -1,7 +1,6 @@
 Coding Challenge Log
 # WK3
 1. Contains Duplicate - Easy - 2026-11-10 - Java - NeetCode
-
 2. Valid Palindrome - Easy - 2026-11-18 - Java - NeetCode
 
 # WK4
@@ -20,3 +19,6 @@ Coding Challenge Log
 9. Customers With Positive Revenue - Easy - 2026-12-11 - SQL - Neetcode
 10. Customers Without Orders - Easy - 2026-12-11 - SQL - Neetcode
 
+# WK8
+11. Java Hashset - Easy - 2026-12-22 - Java - HackerRank
+12. Java Map - Easy - 2026-12-22 - Java - HackerRank
