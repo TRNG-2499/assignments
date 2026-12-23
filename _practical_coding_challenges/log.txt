@@ -1,17 +1,17 @@
-Name                                Difficulty  Date Completed  Programming Language    Coding Challenge Platform   How                             Test Cases Passed
-Simple Array Sum                    Easy        2026-11-9       Java 15                 HackerRank                  Pseudocode and Implementation   3/3
-Organizing Containers of Balls      Medium                      Java 15                 HackerRank                  ...                             1/2
-Number Line Jumps                   Easy        2026-11-9       Java 15                 HackerRank                  Pseudocode and Implementation   30/30
-Staircase                           Easy        2026-11-10      Java 15                 HackerRank                  Pseudocode and Implementation   1/1
-A Very Big Sum                      Easy        2026-11-11      Java 15                 HackerRank                  Pseudocode and Implementation   2/2
-Diagonal Difference                 Easy        2026-11-19      Java 15                 HackerRank                  Pseudocode and Implementation   11/11
-Plus Minus                          Easy        2026-11-19      Java 15                 HackerRank                  Pseudocode and Implementation   12/12
-Birthday Cake Candles               Easy        2026-11-24      Java 15                 HackerRank                  Pseudocode and Implementation   8/8
-Time Conversion                     Easy        2026-11-24      Java 15                 HackerRank                  Pseudocode and Implementation   10/10
-Grading Students                    Easy        2026-12-02      Java 15                 HackerRank                  Pseudocode and Implementation   12/12
-Apples and Oranges                  Easy        2026-12-04      Java 15                 HackerRank                  Pseudocode and Implementation   12/12
-Breaking the Records                Easy        2026-12-07      Java 15                 HackerRank                  Pseudocode and Implementation   15/15
-Subarray Division                   Easy        2026-12-11      Java 15                 HackerRank                  Pseudocode and Implementation   3/3
-Utopian Tree                        Easy        2026-12-15      Java 15                 HackerRank                  Pseudocode and Implementation   2/2
-The Grid Search                     Medium      2026-12-18      Java 15                 HackerRank                  Pseudocode and Implementation   2/2
-Queen's Attack II                   Medium                      Java 15                 HackerRank                  Pseudocode and Implementation   2/3
+Name                                Difficulty  Date Completed  Programming Language    Coding Challenge Platform   How                                                 Test Cases Passed
+Simple Array Sum                    Easy        2026-11-9       Java 15                 HackerRank                  Pseudocode and Implementation                       3/3
+Organizing Containers of Balls      Medium                      Java 15                 HackerRank                  ...                                                 1/2
+Number Line Jumps                   Easy        2026-11-9       Java 15                 HackerRank                  Pseudocode and Implementation                       30/30
+Staircase                           Easy        2026-11-10      Java 15                 HackerRank                  Pseudocode and Implementation                       1/1
+A Very Big Sum                      Easy        2026-11-11      Java 15                 HackerRank                  Pseudocode and Implementation                       2/2
+Diagonal Difference                 Easy        2026-11-19      Java 15                 HackerRank                  Pseudocode and Implementation                       11/11
+Plus Minus                          Easy        2026-11-19      Java 15                 HackerRank                  Pseudocode and Implementation                       12/12
+Birthday Cake Candles               Easy        2026-11-24      Java 15                 HackerRank                  Pseudocode and Implementation                       8/8
+Time Conversion                     Easy        2026-11-24      Java 15                 HackerRank                  Pseudocode and Implementation                       10/10
+Grading Students                    Easy        2026-12-02      Java 15                 HackerRank                  Pseudocode and Implementation                       12/12
+Apples and Oranges                  Easy        2026-12-04      Java 15                 HackerRank                  Pseudocode and Implementation                       12/12
+Breaking the Records                Easy        2026-12-07      Java 15                 HackerRank                  Pseudocode and Implementation                       15/15
+Subarray Division                   Easy        2026-12-11      Java 15                 HackerRank                  Pseudocode and Implementation                       3/3
+Utopian Tree                        Easy        2026-12-15      Java 15                 HackerRank                  Pseudocode and Implementation                       2/2
+The Grid Search                     Medium      2026-12-18      Java 15                 HackerRank                  Pseudocode and Implementation                       2/2
+Queen's Attack II                   Medium      2026-12-23      Java 15                 HackerRank                  Pseudocode, Implementation, & Revision/Testing      3/3
