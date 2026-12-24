@@ -22,3 +22,9 @@ Coding Challenge Log
 # WK8
 11. Java Hashset - Easy - 2026-12-22 - Java - HackerRank
 12. Java Map - Easy - 2026-12-22 - Java - HackerRank
+
+# WK9
+11. Java Substring - Easy - 2026-12-24 - Java - HackerRank
+12. Revising the Select Query I - Easy - 2026-12-24 - SQL - HackerRank
+
+
