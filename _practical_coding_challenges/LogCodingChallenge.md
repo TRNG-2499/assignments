@@ -26,5 +26,7 @@ Coding Challenge Log
 # WK9
 11. Java Substring - Easy - 2026-12-24 - Java - HackerRank
 12. Revising the Select Query I - Easy - 2026-12-24 - SQL - HackerRank
+13. Item List Manager - Medium - 2026-12-25 - React - HackerRank
+14. Slideshow - Medium - 2026-12-25 - React - HackerRank
 
 
