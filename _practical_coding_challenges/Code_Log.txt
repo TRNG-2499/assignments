@@ -13,3 +13,5 @@ Coding Challenge Log
 11. Container With Most Water - Medium - 2026-12-10 - Java - NeetCode
 12. Spiral Matrix - Medium - 2026-12-16 - Java - NeetCode
 13. Reverse Polish Notation - Medium - 2026-12-17 - Java - NeetCode
+14. Linked List Cycle Detection - Easy - 2026-12-29 - Java - LeetCode
+15. Min Stack - Easy - 2026-12-29 - Java - LeetCode
