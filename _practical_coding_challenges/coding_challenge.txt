@@ -1,4 +1,4 @@
-1. Sqrt(x) - Easy - 2026-11-09 - Java - LeetCode
+	1. Sqrt(x) - Easy - 2026-11-09 - Java - LeetCode
 2. Simplify Path - Medium - 2026-11-09- java - LeetCode
 3. Add Two Numbers - Medium - 2026-11-09- java- LeetCode
 4. Longest Substring Without Repeating Characters - Medum - 2026-11-11- Java - LeetCode
@@ -21,3 +21,6 @@
 21 Java Output Formatting - easy - 2026-12-16 - java - hackerank
 22. Item List Manager - medium - 2026 - 12- 16 - react - hackerank
 23 Java Stdin and Stdout II - easy - 2026 - 12- 16 - java - hackerank
+24. Java Datatypes - easy - 2026 - 12- 21 - java - hackerank
+25. 3148. Maximum Difference Score in a Grid - medium - 2026 - 12 - 24 - java - leetcode
+26. Java End-of-file - easy - 2026 - 12- 21 - java - hackerank
