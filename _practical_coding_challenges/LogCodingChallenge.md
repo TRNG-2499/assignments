@@ -29,5 +29,12 @@ Coding Challenge Log
 13. Item List Manager - Medium - 2026-12-25 - React - HackerRank
 14. Slideshow - Medium - 2026-12-25 - React - HackerRank
 15. Word Omitter - Hard - 2026-12-25 - React - HackerRank
+16. Contact Form - Medium - 2026-12-25 - React - HackerRank
+
+# Wk10
+17. Employee Validation - Medium - 2026-12-29 - React - HackerRank 
+(Bug in HackerRank React tests: hardcoded 2025-04-12 "future" date 
+causes 3 valid tests to fail when using real new Date())
+18. 
 
 
