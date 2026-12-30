@@ -23,4 +23,8 @@
 23 Java Stdin and Stdout II - easy - 2026 - 12- 16 - java - hackerank
 24. Java Datatypes - easy - 2026 - 12- 21 - java - hackerank
 25. 3148. Maximum Difference Score in a Grid - medium - 2026 - 12 - 24 - java - leetcode
-26. Java End-of-file - easy - 2026 - 12- 21 - java - hackerank
+26. Java End-of-file - easy - 2026 - 12- 24 - java - hackerank
+27 Trapping Rain Water hard - 2026 - 12- 28 - java - leetcode
+28 Wildcard Matching hard - 2026 - 12- 28 - java - leetcode
+29. Code Review Feedback - 2026 - 12 -30 -react- hackerank - medium
+30 Item List Manager2026 - 12 -30 -react- hackerank -medium
