@@ -16,3 +16,5 @@ Utopian Tree                        Easy        2026-12-15      Java 15         
 The Grid Search                     Medium      2026-12-18      Java 15                 HackerRank                  Pseudocode and Implementation                                           2/2
 Queen's Attack II                   Medium      2026-12-23      Java 15                 HackerRank                  Pseudocode, Implementation, & Revision/Testing                          3/3
 3D Surface Area                     Medium      2026-12-24      Java 15                 HackerRank                  Partial Commenting, Implementation, & Revision/Testing                  2/2
+The Bomberman Game                  Medium      2026-12-31      Java 15                 HackerRank                  Implementation                                                          1/2
+Migratory Birds                     Easy        2026-12-31      Java 15                 HackerRank                  Commenting & Implementation                                             2/2
