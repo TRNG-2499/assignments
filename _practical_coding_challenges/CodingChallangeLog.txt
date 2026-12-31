@@ -75,3 +75,27 @@ Difficulty of challenge: easy
 Date completed: 12/18/2026
 Programming Language used: java
 Coding challenge platform: HackerRank
+
+Name of challenge: Java Int to String
+Difficulty of challenge: easy
+Date completed: 12/23/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
+
+Name of challenge: Java Date and Time
+Difficulty of challenge: easy
+Date completed: 12/23/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
+
+Name of challenge: Java Currency Formatter
+Difficulty of challenge: easy
+Date completed: 12/31/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
+
+Name of challenge: Java Strings Introduction
+Difficulty of challenge: easy
+Date completed: 12/31/2026
+Programming Language used: java
+Coding challenge platform: HackerRank
