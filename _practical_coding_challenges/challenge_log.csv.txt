@@ -26,3 +26,5 @@ African Cities,Easy,12-18-26,SQL,HackerRank
 Average Population of Each Continent,Easy,12-18-26,SQL,HackerRank
 Top Competitors,Medium,12-21-26,SQL,HackerRank
 Extra Long Factorials,Medium,12-21-26,Java,HackerRank
+Revising Aggregations - Averages,Easy,12-31-26,SQL,HackerRank
+Higher Thank 75 Marks,Easy,12-31-26,SQL,HackerRank
