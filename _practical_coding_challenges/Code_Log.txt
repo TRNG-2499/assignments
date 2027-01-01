@@ -15,3 +15,5 @@ Coding Challenge Log
 13. Reverse Polish Notation - Medium - 2026-12-17 - Java - NeetCode
 14. Linked List Cycle Detection - Easy - 2026-12-29 - Java - LeetCode
 15. Min Stack - Easy - 2026-12-29 - Java - LeetCode
+16. Diagonal Difference - Easy - 2026-12-29 - Java - Hackerrank
+17. Compare the Triplets - Easy - 2026-12-30 - Java - Hackerrank
