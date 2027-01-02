@@ -36,5 +36,7 @@ Coding Challenge Log
 (5/8 passed; Bug in HackerRank React tests: hardcoded 2025-04-12 "future" date 
 causes 3 valid tests to fail when using real new Date())
 18. Java Strings Introduction - Easy - 2027-01-01 - Java - HackerRank
+19. Java Substrings Comparisons - Easy - 2027-01-02 - Java - HackerRank
+
 
 
