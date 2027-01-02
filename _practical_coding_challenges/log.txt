@@ -18,3 +18,4 @@ Queen's Attack II                   Medium      2026-12-23      Java 15         
 3D Surface Area                     Medium      2026-12-24      Java 15                 HackerRank                  Partial Commenting, Implementation, & Revision/Testing                  2/2
 The Bomberman Game                  Medium      2026-12-31      Java 15                 HackerRank                  Implementation                                                          1/2
 Migratory Birds                     Easy        2026-12-31      Java 15                 HackerRank                  Commenting & Implementation                                             2/2
+Bill Division                       Easy        2026-1-1        Java 15                 HackerRank                  Commenting & Implementation                                             1/2
